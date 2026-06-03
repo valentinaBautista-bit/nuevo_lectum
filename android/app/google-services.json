@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "683063182067",
+    "project_id": "lectum-b2bab",
+    "storage_bucket": "lectum-b2bab.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:683063182067:android:f7800e62a9573bbd532d86",
+        "android_client_info": {
+          "package_name": "com.example.aplicacion_lectum"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "683063182067-a6todc1cenou7nn3iojmdvr80k9ho5sh.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.aplicacion_lectum",
+            "certificate_hash": "3faf6376085aa27ecbb455178cdb2ca98b5aa3d1"
+          }
+        },
+        {
+          "client_id": "683063182067-ek0josvec51qmve5260kihsmf617ikcd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAKFkC6YmAtswrcKZmWaV3bRzAbLZAooko"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "683063182067-ek0josvec51qmve5260kihsmf617ikcd.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "683063182067-18sas6itua11a27piiqk78tbgvcbrono.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.aplicacionLectum"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

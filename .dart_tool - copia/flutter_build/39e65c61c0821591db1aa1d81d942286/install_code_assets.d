@@ -1,0 +1,1 @@
+ C:\\Users\\valentina\\Downloads\\aplicacion_lectum_actual\\.dart_tool\\flutter_build\\39e65c61c0821591db1aa1d81d942286\\native_assets.json: 
